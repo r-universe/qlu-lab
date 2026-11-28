@@ -5,3 +5,7 @@
 [submodule "POPInf"]
 	path = POPInf
 	url = https://github.com/qlu-lab/popinf
+[submodule "sardine"]
+	path = sardine
+	url = https://github.com/qlu-lab/sardine
+	subdir = r
